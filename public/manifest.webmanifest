@@ -1,5 +1,5 @@
 {
-  "name": "ep-board — Lavagna Collaborativa",
+  "name": "ep-board",
   "short_name": "ep-board",
   "description": "Lavagna collaborativa in tempo reale per diagrammi e schemi multiplayer.",
   "start_url": "/",
